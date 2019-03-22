@@ -1,0 +1,13 @@
+Welcome to the ML-concepts wiki!
+
+1. Loss Functions: https://heartbeat.fritz.ai/5-regression-loss-functions-all-machine-learners-should-know-4fb140e9d4b0
+2. Cost sensitive learning using loss functions: 
+3. MAP vs MLE
+4. 
+
+Experimental Design
+1. Randomization
+2. ANOVA 
+3. Power Calculation (closed form, simulation)
+4. Matching
+5. ...
