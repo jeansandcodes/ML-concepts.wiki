@@ -28,8 +28,8 @@ Concepts in Experimental Design
 Sampling:
 *  StatsCan package: https://www.mat.ulaval.ca/fileadmin/mat/documents/lrivest/Publications/102Bail-Rivest11.pdf\ 
 *  Models: \
-** Binomial(variance, mean, correction factor to unbiased) \ 
-** Hypergeometric (variance, mean, correction factor to unbiased) \
+   1. Binomial(variance, mean, correction factor to unbiased) \ 
+   2. Hypergeometric (variance, mean, correction factor to unbiased) \
 
 Data visualization:
 1. EDA: 
