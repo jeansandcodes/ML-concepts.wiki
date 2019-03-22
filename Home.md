@@ -9,9 +9,9 @@ Concepts in ML:
 6. Monte Carlo theory, methods and examples: https://statweb.stanford.edu/~owen/mc/ 
 7. Probability Graphical Models: http://www.cs.cmu.edu/~epxing/Class/10708-14/lecture.html 
 8. Interesting techniques: 
-9. Variation Inference:
-10.Neural nets (reverse autodiff):
-11.REINFORCE:
+9. Variation Inference: \
+10.Neural nets (reverse autodiff): \
+11.REINFORCE: \
 12.Time Series (Lecture Notes): \
 a. MIT: https://ocw.mit.edu/courses/economics/14-384-time-series-analysis-fall-2013/lecture-notes/ \
 b. USC: http://people.stat.sc.edu/wang528/Stat%20720/STAT720%20Notes.pdf \
