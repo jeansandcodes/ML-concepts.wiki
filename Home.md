@@ -17,6 +17,8 @@ Welcome to the ML-concepts wiki!
    UOttawa: https://mysite.science.uottawa.ca/rkulik/mat3379/LectureNotes2016.pdf
 13.Tricks
 
+\ 
+
 Experimental Design
 1. Randomization
 2. Power Calculation (closed form, simulation)
