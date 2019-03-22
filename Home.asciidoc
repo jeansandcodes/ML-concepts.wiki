@@ -10,15 +10,15 @@ Welcome to the ML-concepts wiki!
 8. Interesting techniques:
 9. Variation Inference
 10.Neural nets (reverse autodiff) 
-11.REINFORCE 
+11.REINFORCE...
 
 Experimental Design
 1. Randomization
 2. Power Calculation (closed form, simulation)
 3. ANOVA 
 4. Matching/propensity scores
-5. Latin Squares
-... 
+5. Latin Squares...
+
 
 Data visualization:
 EDA: https://github.com/jeansandcodes/Coursera-Exploratory-Data-Analysis
