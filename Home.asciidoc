@@ -19,3 +19,6 @@ Experimental Design
 4. Matching/propensity scores
 5. Latin Squares
 ... 
+
+Data visualization:
+EDA: https://github.com/jeansandcodes/Coursera-Exploratory-Data-Analysis
