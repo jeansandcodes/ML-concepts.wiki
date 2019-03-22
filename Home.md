@@ -16,7 +16,7 @@ Concepts in ML:
 a. MIT: https://ocw.mit.edu/courses/economics/14-384-time-series-analysis-fall-2013/lecture-notes/ \
 b. USC: http://people.stat.sc.edu/wang528/Stat%20720/STAT720%20Notes.pdf \
 c. UOttawa: https://mysite.science.uottawa.ca/rkulik/mat3379/LectureNotes2016.pdf 
-* Tricks 
+*  Tricks 
 
 Concepts in Experimental Design
 1. Randomization 
