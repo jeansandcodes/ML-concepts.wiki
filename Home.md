@@ -26,7 +26,8 @@ Concepts in Experimental Design
 5. Latin Squares... 
 
 Sampling:
-*  StatsCan package: https://www.mat.ulaval.ca/fileadmin/mat/documents/lrivest/Publications/102Bail-Rivest11.pdf\ 
+*  StatsCan package: 
+   1. https://www.mat.ulaval.ca/fileadmin/mat/documents/lrivest/Publications/102Bail-Rivest11.pdf\ 
 *  Models: 
    1. Binomial(variance, mean, correction factor to unbiased) 
    2. Hypergeometric (variance, mean, correction factor to unbiased) 
