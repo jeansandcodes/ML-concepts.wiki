@@ -27,4 +27,4 @@ Concepts in Experimental Design
 
 
 Data visualization:
-1. EDA: https://github.com/jeansandcodes/Coursera-Exploratory-Data-Analysis ...
+1. EDA: 
