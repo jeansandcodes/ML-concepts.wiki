@@ -1,4 +1,4 @@
-Welcome to the ML-concepts wiki! 
+Welcome to the ML-Stats-concepts wiki! 
 
 Concepts in ML: 
 
@@ -25,6 +25,8 @@ Concepts in Experimental Design
 4. Matching/propensity scores 
 5. Latin Squares... 
 
+Sampling:
+1. StatsCan package: https://www.mat.ulaval.ca/fileadmin/mat/documents/lrivest/Publications/102Bail-Rivest11.pdf
 
 Data visualization:
 1. EDA: 
