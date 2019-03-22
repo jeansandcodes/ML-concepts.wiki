@@ -1,6 +1,6 @@
 Welcome to the ML-concepts wiki! 
 
-*Concepts in ML: 
+Concepts in ML: 
 1. Loss Functions: https://heartbeat.fritz.ai/5-regression-loss-functions-all-machine-learners-should-know-4fb140e9d4b0
 2. Cost sensitive learning: 
 3. MAP vs MLE:
@@ -18,7 +18,7 @@ Welcome to the ML-concepts wiki!
    UOttawa: https://mysite.science.uottawa.ca/rkulik/mat3379/LectureNotes2016.pdf
 13.Tricks
 
-*Concepts in Experimental Design
+Concepts in Experimental Design
 1. Randomization
 2. Power Calculation (closed form, simulation)
 3. ANOVA 
@@ -27,4 +27,4 @@ Welcome to the ML-concepts wiki!
 
 
 Data visualization:
-EDA: https://github.com/jeansandcodes/Coursera-Exploratory-Data-Analysis
+1. EDA: https://github.com/jeansandcodes/Coursera-Exploratory-Data-Analysis ...
