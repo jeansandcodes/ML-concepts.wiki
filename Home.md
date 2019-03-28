@@ -15,14 +15,15 @@ Concepts in ML:
 * Time Series (Lecture Notes): \
 a. MIT: https://ocw.mit.edu/courses/economics/14-384-time-series-analysis-fall-2013/lecture-notes/ \
 b. USC: http://people.stat.sc.edu/wang528/Stat%20720/STAT720%20Notes.pdf \
-c. UOttawa: https://mysite.science.uottawa.ca/rkulik/mat3379/LectureNotes2016.pdf 
-*  Variatinonal Autoencoders: https://krasserm.github.io/2018/07/27/dfc-vae/
-                            : https://ermongroup.github.io/cs228-notes/extras/vae/
-                            : https://jaan.io/what-is-variational-autoencoder-vae-tutorial/
-                            : https://arxiv.org/pdf/1312.6114.pdf
-                            : https://krasserm.github.io/2018/07/27/dfc-vae/
-                            : https://ermongroup.github.io/cs228-notes/preliminaries/applications/
-   Use cases: contour plotting (https://eng.ucmerced.edu/people/jyang44/papers/cvpr16_contour_final.pdf)
+c. UOttawa: https://mysite.science.uottawa.ca/rkulik/mat3379/LectureNotes2016.pdf \
+*  Variatinonal Autoencoders: 
+1. https://krasserm.github.io/2018/07/27/dfc-vae/ \
+2. https://ermongroup.github.io/cs228-notes/extras/vae/ \
+3. https://jaan.io/what-is-variational-autoencoder-vae-tutorial/ \
+4. https://arxiv.org/pdf/1312.6114.pdf \
+5. https://krasserm.github.io/2018/07/27/dfc-vae/ \
+6. https://ermongroup.github.io/cs228-notes/preliminaries/applications/ \
+   Use cases: contour plotting (https://eng.ucmerced.edu/people/jyang44/papers/cvpr16_contour_final.pdf) \
 Concepts in Experimental Design
 1. Randomization 
 2. Power Calculation (closed form, simulation) 
